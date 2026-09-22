@@ -1,0 +1,7 @@
+row_number,sku,title,reasons
+2,CH-1001,Mid-Century Modern Velvet Armchair,Invalid or missing image URL: '4'
+5,CH-1004,MCM Ceramic Table Lamp,Missing category
+6,CH-1005,,Missing product title
+7,CH-1001,Duplicate SKU Armchair Blue,Duplicate SKU 'CH-1001' detected; Invalid or missing image URL: '2'
+8,CH-1006,Danish Teak Credenza Sideboard,Invalid or missing image URL: '0'
+10,CH-1008,"Solid Oak Dining Table 84""",Invalid or missing image URL: '3'

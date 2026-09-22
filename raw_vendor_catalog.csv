@@ -1,0 +1,13 @@
+sku,title,category,price,quantity,image_url
+CH-1001,Mid-Century Modern Velvet Armchair,furniture,$1,250.00,4,https://images.example.com/products/armchair1.jpg
+ch-1002,VINTAGE BRASS PENDANT LIGHT,lighting,USD 349.50,12,https://images.example.com/products/pendant.png
+CH-1003,Hand-Knotted Wool Area Rug (8x10),RUGS,$2400,2,https://images.example.com/products/rug8x10.webp
+CH-1004,MCM Ceramic Table Lamp,,$180.00,5,https://images.example.com/products/lamp.jpg
+CH-1005,,Art,$550.00,1,https://images.example.com/products/painting.jpg
+CH-1001,Duplicate SKU Armchair Blue,furniture,$1,100.00,2,https://images.example.com/products/armchair2.jpg
+CH-1006,Danish Teak Credenza Sideboard,furniture,$3,200.00,0,https://images.example.com/products/credenza.jpg
+CH-1007,Abstract Oil on Canvas Painting,art,-$150.00,1,https://images.example.com/products/canvas.jpg
+CH-1008,Solid Oak Dining Table 84",furniture,$1,890.00,3,invalid-url-path
+CH-1009,Art Deco Wall Sconce (Pair),lighting,$420.00,8,https://images.example.com/products/sconce.jpg
+CH-1010,Scandinavian Boucle Ottoman,furniture,$380.00,15,https://images.example.com/products/ottoman.jpg
+CH-1011,Hand-Blown Glass Vase,decor,$95.00,20,https://images.example.com/products/vase.jpg
